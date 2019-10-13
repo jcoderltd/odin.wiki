@@ -56,3 +56,10 @@ context.initialize();
 
 A a = context.get(A.class);
 ```
+
+If you run this example you should get the following output:
+
+```text
+B is initialized
+A is initialized
+```
