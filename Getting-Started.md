@@ -16,6 +16,8 @@ compile 'io.jcoder.odin:odin-core:0.1.0'
 
 ## Basic example usage with annotations:
 
+**NOTE:** You can find this example [here|https://github.com/jcoderltd/odin/blob/master/odin-examples/src/main/java/io/jcoder/odin/examples/gettingstarted/GettingStartedApp.java]
+
 Assume you have 2 classes `A` and `B` where `A` depends on `B`:
 
 ```java
@@ -51,4 +53,6 @@ InjectionContext context = new DefaultInjectionContext();
 context.register(annotated(A.class));
 context.register(annotated(B.class));
 context.initialize();
+
+A a = context.get(A.class);
 ```
