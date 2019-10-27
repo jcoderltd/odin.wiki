@@ -8,10 +8,10 @@
 
 ```gradle
 // if you want annotations support
-compile 'io.jcoder.odin:odin-annotations:0.1.0'
+compile 'io.jcoder.odin:odin-annotations:0.2.1'
 
 // if you want only the core
-compile 'io.jcoder.odin:odin-core:0.1.0'
+compile 'io.jcoder.odin:odin-core:0.2.1'
 ```
 
 ## Basic example usage with annotations:
